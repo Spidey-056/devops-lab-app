@@ -8,7 +8,7 @@ pipeline {
     APP_PORT       = '3000'
   }
 
-  tools { nodejs 'NodeJS-18' }
+  tools { nodejs 'NodeJS-26' }
 
   options { timeout(time: 30, unit: 'MINUTES') }
 
